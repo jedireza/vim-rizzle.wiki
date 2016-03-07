@@ -1,1 +1,1 @@
-Welcome to the vim-rizzle wiki!
+[[media/screenshot.gif]]
